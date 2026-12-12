@@ -1,0 +1,251 @@
+Game,Recipe Number,Recipe,Recipe Detail,Requirement Number,Options,Original Label
+BOTW,0,Creamy Heart Soup,Soup,0,Radish,Radish
+BOTW,0,Creamy Heart Soup,Soup,1,Hydromelon,Hydromelon
+BOTW,0,Creamy Heart Soup,Soup,2,Voltfruit,Voltfruit
+BOTW,0,Creamy Heart Soup,Soup,3,Fresh Milk,Fresh Milk
+BOTW,1,Cream of Mushroom Soup,Soup,0,Mushroom,Mushroom
+BOTW,1,Cream of Mushroom Soup,Soup,1,Plant,Vegetable / Herb / Flower
+BOTW,1,Cream of Mushroom Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,2,Cream of Vegetable Soup,Soup,0,Plant,Vegetable / Herb / Flower
+BOTW,2,Cream of Vegetable Soup,Soup,1,Rock Salt,Rock Salt
+BOTW,3,Veggie Cream Soup,Soup,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,3,Veggie Cream Soup,Soup,1,Rock Salt,Rock Salt
+BOTW,4,Pumpkin Stew,Stew,0,Fortified Pumpkin,Fortified Pumpkin
+BOTW,4,Pumpkin Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,4,Pumpkin Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,4,Pumpkin Stew,Stew,3,Fresh Milk,Fresh Milk
+BOTW,5,Carrot Stew,Stew,0,Carrot,Carrot
+BOTW,5,Carrot Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,5,Carrot Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,6,Vegetable Risotto,Risotto,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,6,Vegetable Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,6,Vegetable Risotto,Risotto,2,Goat Butter,Goat Butter
+BOTW,6,Vegetable Risotto,Risotto,3,Rock Salt,Rock Salt
+BOTW,7,Mushroom Risotto,Risotto,0,Mushroom,Mushroom
+BOTW,7,Mushroom Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,7,Mushroom Risotto,Risotto,2,Goat Butter,Goat Butter
+BOTW,8,Vegetable Curry,Curry,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,8,Vegetable Curry,Curry,1,Hylian Rice,Hylian Rice
+BOTW,8,Vegetable Curry,Curry,2,Goron Spice,Goron Spice
+BOTW,9,Curry Pilaf,Curry,0,Goat Butter,Goat Butter
+BOTW,9,Curry Pilaf,Curry,1,Hylian Rice,Hylian Rice
+BOTW,10,Curry Rice,Curry,0,Hylian Rice,Hylian Rice
+BOTW,11,Fried Egg and Rice,Rice,0,Bird Egg,Bird Egg
+BOTW,11,Fried Egg and Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,12,Veggie Rice Balls,Rice Balls,0,Plant,Vegetable / Herb / Flower
+BOTW,12,Veggie Rice Balls,Rice Balls,1,Hylian Rice,Hylian Rice
+BOTW,13,Mushroom Rice Balls,Rice Balls,0,Mushroom,Mushroom
+BOTW,14,Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,15,Mushroom Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,15,Mushroom Omelet,Omelets,1,Mushroom,Mushroom
+BOTW,15,Mushroom Omelet,Omelets,2,Goat Butter,Goat Butter
+BOTW,15,Mushroom Omelet,Omelets,3,Rock Salt,Rock Salt
+BOTW,16,Vegetable Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,16,Vegetable Omelet,Omelets,1,Plant,Vegetable / Herb / Flower
+BOTW,16,Vegetable Omelet,Omelets,2,Goat Butter,Goat Butter
+BOTW,17,Herb Sauté,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,17,Herb Sauté,Greens,1,Goron Spice,Goron Spice
+BOTW,18,Salt-Grilled Greens,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,18,Salt-Grilled Greens,Greens,1,Rock Salt,Rock Salt
+BOTW,19,Fried Wild Greens,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,20,Copious Fried Wild Greens,Greens,0,Plant,Any 4 Different Vegetable / Herb / Flower
+BOTW,21,Fragrant Mushroom Sauté,Mushrooms,0,Mushroom,Mushroom
+BOTW,21,Fragrant Mushroom Sauté,Mushrooms,1,Goron Spice,Goron Spice
+BOTW,22,Salt-Grilled Mushrooms,Mushrooms,0,Mushroom,Mushroom
+BOTW,22,Salt-Grilled Mushrooms,Mushrooms,1,Rock Salt,Rock Salt
+BOTW,23,Steamed Mushroom,Mushrooms,0,Mushroom,Mushroom
+BOTW,23,Steamed Mushroom,Mushrooms,1,Plant,Vegetable / Herb / Flower
+BOTW,24,Mushroom Skewer,Mushrooms,0,Mushroom,Mushroom
+BOTW,25,Copious Mushroom Skewers,Mushrooms,0,Mushroom,Any 4 Different Mushrooms
+BOTW,26,Clam Chowder,Soup,0,Hearty Blueshell Snail,Hearty Blueshell Snail
+BOTW,26,Clam Chowder,Soup,1,Tabantha Wheat,Tabantha Wheat
+BOTW,26,Clam Chowder,Soup,2,Goat Butter,Goat Butter
+BOTW,26,Clam Chowder,Soup,3,Fresh Milk,Fresh Milk
+BOTW,27,Creamy Seafood Soup,Soup,0,Seafood,Any Seafood
+BOTW,27,Creamy Seafood Soup,Soup,1,Plant,Herb / Vegetable / Flower
+BOTW,27,Creamy Seafood Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,28,Seafood Curry,Curry,0,Blueshell Snail | Porgy,Blueshell Snail / Porgy
+BOTW,28,Seafood Curry,Curry,1,Hylian Rice,Hylian Rice
+BOTW,28,Seafood Curry,Curry,2,Goron Spice,Goron Spice
+BOTW,29,Salmon Risotto,Risotto,0,Hearty Salmon,Hearty Salmon
+BOTW,29,Salmon Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,29,Salmon Risotto,Risotto,2,Rock Salt,Rock Salt
+BOTW,29,Salmon Risotto,Risotto,3,Goat Butter,Goat Butter
+BOTW,30,Crab Risotto,Risotto,0,Crab,Crab
+BOTW,30,Crab Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,30,Crab Risotto,Risotto,2,Rock Salt,Rock Salt
+BOTW,31,Seafood Fried Rice,Rice,0,Blueshell Snail | Porgy,Blueshell Snail / Porgy
+BOTW,31,Seafood Fried Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,31,Seafood Fried Rice,Rice,2,Rock Salt,Rock Salt
+BOTW,32,Seafood Paella,Rice,0,Blueshell Snail,Blueshell Snail & Porgy
+BOTW,32,Seafood Paella,Rice,1,Porgy,Blueshell Snail & Porgy
+BOTW,32,Seafood Paella,Rice,2,Hylian Rice,Hylian Rice
+BOTW,32,Seafood Paella,Rice,3,Rock Salt,Rock Salt
+BOTW,32,Seafood Paella,Rice,4,Goat Butter,Goat Butter
+BOTW,33,Crab Omelet with Rice,Rice,0,Crab,Crab
+BOTW,33,Crab Omelet with Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,33,Crab Omelet with Rice,Rice,2,Rock Salt,Rock Salt
+BOTW,33,Crab Omelet with Rice,Rice,3,Egg,Egg
+BOTW,34,Seafood Rice Balls,Rice,0,Fish,Fish
+BOTW,34,Seafood Rice Balls,Rice,1,Hylian Rice,Hylian Rice
+BOTW,35,Salmon Meuniere,Meuniere,0,Hearty Salmon,Hearty Salmon
+BOTW,35,Salmon Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,35,Salmon Meuniere,Meuniere,2,Goat Butter,Goat Butter
+BOTW,36,Porgy Meuniere,Meuniere,0,Porgy,Porgy
+BOTW,36,Porgy Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,37,Seafood Meuniere,Meuniere,0,Seafood,Other Seafood
+BOTW,37,Seafood Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,38,Fish Pie,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,38,Fish Pie,Other Seafood Specialties,1,Tabantha Wheat,Tabantha Wheat
+BOTW,38,Fish Pie,Other Seafood Specialties,2,Rock Salt,Rock Salt
+BOTW,38,Fish Pie,Other Seafood Specialties,3,Goat Butter,Goat Butter
+BOTW,39,Glazed Seafood,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,39,Glazed Seafood,Other Seafood Specialties,1,Courser Bee Honey,Courser Bee Honey
+BOTW,40,Spicy Peppered Seafood,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,40,Spicy Peppered Seafood,Other Seafood Specialties,1,Spicy Pepper,Spicy Pepper
+BOTW,41,Crab Stir-Fry,Other Seafood Specialties,0,Crab,Crab
+BOTW,41,Crab Stir-Fry,Other Seafood Specialties,1,Goron Spice,Goron Spice
+BOTW,42,Salt-Grilled Crab,Other Seafood Specialties,0,Crab,Crab
+BOTW,42,Salt-Grilled Crab,Other Seafood Specialties,1,Rock Salt,Rock Salt
+BOTW,43,Salt-Grilled Fish,Other Seafood Specialties,0,Fish,Fish
+BOTW,44,Steamed Fish,Other Seafood Specialties,0,Fish,Fish
+BOTW,44,Steamed Fish,Other Seafood Specialties,1,Plant,Herb / Vegetable / Flower
+BOTW,45,Seafood Skewer,Skewer,0,Seafood,Any Snail or Crab
+BOTW,46,Fish Skewer,Skewer,0,Fish,Any Fish
+BOTW,47,Copious Fish Skewers,Skewer,0,Fish,Any 4 Different Fish
+BOTW,48,Fish and Mushroom Skewer,Skewer,0,Fish,Fish
+BOTW,48,Fish and Mushroom Skewer,Skewer,1,Mushroom,Mushroom
+BOTW,49,Creamy Meat Soup,Soup,0,Meat,Any Raw Meat
+BOTW,49,Creamy Meat Soup,Soup,1,Plant,Herb / Vegetable / Flower
+BOTW,49,Creamy Meat Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,49,Creamy Meat Soup,Soup,3,Fresh Milk,Fresh Milk
+BOTW,50,Meat Stew,Stew,0,Meat | Bird Drumstick,Raw Meat or Bird Drumstick
+BOTW,50,Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,50,Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,50,Meat Stew,Stew,3,Fresh Milk,Fresh Milk
+BOTW,51,Prime Meat Stew,Stew,0,Raw Prime Meat | Bird Thigh,Raw Prime Meat or Bird Thigh
+BOTW,51,Prime Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,51,Prime Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,52,Gourmet Meat Stew,Stew,0,Raw Gourmet Meat | Whole Bird,Raw Gourmet Meat or Whole Bird
+BOTW,52,Gourmet Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,52,Gourmet Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,0,Meat,Raw Meat
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,1,Hylian Rice,Hylian Rice
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,2,Goron Spice,Goron Spice
+BOTW,54,"Poultry Curry (Prime, Gourmet)",Curry,0,Poultry,Raw Bird
+BOTW,54,"Poultry Curry (Prime, Gourmet)",Curry,1,Hylian Rice,Hylian Rice
+BOTW,55,Steamed Meat,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,55,Steamed Meat,Other Meat Specialties,1,Plant,Herb / Vegetable / Flower
+BOTW,56,Glazed Meat,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,56,Glazed Meat,Other Meat Specialties,1,Courser Bee Honey,Courser Bee Honey
+BOTW,57,Pepper Steak,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,57,Pepper Steak,Other Meat Specialties,1,Spicy Pepper,Spicy Pepper
+BOTW,58,Meaty Rice Balls,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,58,Meaty Rice Balls,Other Meat Specialties,1,Hylian Rice,Hylian Rice
+BOTW,59,Meat-Stuffed Pumpkins,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,59,Meat-Stuffed Pumpkins,Other Meat Specialties,1,Fortified Pumpkin,Fortified Pumpkin
+BOTW,60,Meat Pie,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,60,Meat Pie,Other Meat Specialties,1,Tabantha Wheat,Tabantha Wheat
+BOTW,60,Meat Pie,Other Meat Specialties,2,Rock Salt,Rock Salt
+BOTW,60,Meat Pie,Other Meat Specialties,3,Goat Butter,Goat Butter
+BOTW,61,"Spiced Meat Skewer (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat,Raw Meat
+BOTW,61,"Spiced Meat Skewer (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Goron Spice,Goron Spice
+BOTW,62,"Salt-Grilled Meat (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat | Poultry,Raw Meat or Bird
+BOTW,62,"Salt-Grilled Meat (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Rock Salt,Rock Salt
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat | Poultry,Raw Meat or Bird
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Rock Salt,Rock Salt
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,2,Hylian Rice,Hylian Rice
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Poultry,Raw Bird
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Hylian Rice,Hylian Rice
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,2,Bird Egg,Bird Egg
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,3,Goat Butter,Goat Butter
+BOTW,65,Meat Skewer,Skewer,0,Meat,Any Raw Meat
+BOTW,66,Copious Meat Skewers,Skewer,0,Any 4 Different Meats,Any 4 Different Meats
+BOTW,67,Meat and Mushroom Skewer,Skewer,0,Meat,Any Raw Meat
+BOTW,67,Meat and Mushroom Skewer,Skewer,1,Mushroom,Any Mushroom
+BOTW,68,"Meat and Seafood Fry (Prime, Gourmet)",Seafood Fry,0,Meat | Poultry,Raw Meat or Bird
+BOTW,68,"Meat and Seafood Fry (Prime, Gourmet)",Seafood Fry,1,Seafood,Seafood
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,0,Meat,Raw Meat
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,1,Hyrule Bass,Hyrule Bass
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,2,Spicy Pepper,Spicy Pepper
+BOTW,70,Monster Soup,Monster Soup,0,Monster Extract,Monster Extract
+BOTW,70,Monster Soup,Monster Soup,1,Tabantha Wheat,Tabantha Wheat
+BOTW,70,Monster Soup,Monster Soup,2,Goat Butter,Goat Butter
+BOTW,70,Monster Soup,Monster Soup,3,Fresh Milk,Fresh Milk
+BOTW,71,Monster Stew,Monster Stew,0,Monster Extract,Monster Extract
+BOTW,71,Monster Stew,Monster Stew,1,Meat,Any Meat
+BOTW,71,Monster Stew,Monster Stew,2,Seafood,Any Seafood
+BOTW,72,Monster Curry,Monster Curry,0,Monster Extract,Monster Extract
+BOTW,72,Monster Curry,Monster Curry,1,Hylian Rice,Hylian Rice
+BOTW,72,Monster Curry,Monster Curry,2,Goron Spice,Goron Spice
+BOTW,73,Monster Rice Balls,Monster Rice Balls,0,Monster Extract,Monster Extract
+BOTW,73,Monster Rice Balls,Monster Rice Balls,1,Hylian Rice,Hylian Rice
+BOTW,73,Monster Rice Balls,Monster Rice Balls,2,Rock Salt,Rock Salt
+BOTW,74,Monster Cake,Monster Cake,0,Monster Extract,Monster Extract
+BOTW,74,Monster Cake,Monster Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,74,Monster Cake,Monster Cake,2,Goat Butter,Goat Butter
+BOTW,74,Monster Cake,Monster Cake,3,Cane Sugar,Cane Sugar
+BOTW,75,Warm Milk,Milk,0,Fresh Milk,Fresh Milk
+BOTW,76,Wheat Bread,Bread,0,Tabantha Wheat,Tabantha Wheat
+BOTW,76,Wheat Bread,Bread,1,Rock Salt,Rock Salt
+BOTW,77,Simmered Fruit,Fruit,0,Fruit,Any Fruit
+BOTW,78,Copious Simmered Fruit,Fruit,0,Fruit,4 Different Fruits
+BOTW,79,Steamed Fruit,Fruit,0,Fruit,Any Fruit
+BOTW,79,Steamed Fruit,Fruit,1,Plant,Vegetable / Herb / Flower
+BOTW,80,Fruit and Mushroom Mix,Fruit,0,Fruit,Any Fruit
+BOTW,80,Fruit and Mushroom Mix,Fruit,1,Mushroom,Any Mushroom
+BOTW,81,Glazed Mushrooms,Glazed,0,Mushroom,Any Mushroom
+BOTW,81,Glazed Mushrooms,Glazed,1,Courser Bee Honey,Courser Bee Honey
+BOTW,82,Glazed Veggies,Glazed,0,Plant,Any Vegetable
+BOTW,83,Sauteed Peppers,Saute,0,Spicy Pepper,Spicy Pepper
+BOTW,84,Sauteed Nuts,Saute,0,Nut,Any Nuts
+BOTW,85,Apple Pie,Pie,0,Apple,Apple
+BOTW,85,Apple Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,85,Apple Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,85,Apple Pie,Pie,3,Goat Butter,Goat Butter
+BOTW,86,Pumpkin Pie,Pie,0,Pumpkin,Pumpkin
+BOTW,86,Pumpkin Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,86,Pumpkin Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,87,Fruit Pie,Pie,0,Fruit,Any Other Fruit
+BOTW,87,Fruit Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,87,Fruit Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,88,Carrot Cake,Cake,0,Carrot,Carrot
+BOTW,88,Carrot Cake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,88,Carrot Cake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,89,Nutcake,Cake,0,Nut,Any Nut
+BOTW,89,Nutcake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,89,Nutcake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,90,Fruitcake,Cake,0,Apple | Wildberry,Apple / Wildberry
+BOTW,90,Fruitcake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,90,Fruitcake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,91,Plain Crepe,Crepe,0,Tabantha Wheat,Tabantha Wheat
+BOTW,91,Plain Crepe,Crepe,1,Cane Sugar,Cane Sugar
+BOTW,91,Plain Crepe,Crepe,2,Fresh Milk,Fresh Milk
+BOTW,91,Plain Crepe,Crepe,3,Egg,Egg
+BOTW,92,Honey Crepe,Crepe,0,Courser Bee Honey,Courser Bee Honey
+BOTW,92,Honey Crepe,Crepe,1,Tabantha Wheat,Tabantha Wheat
+BOTW,92,Honey Crepe,Crepe,2,Cane Sugar,Cane Sugar
+BOTW,92,Honey Crepe,Crepe,3,Fresh Milk,Fresh Milk
+BOTW,92,Honey Crepe,Crepe,4,Egg,Egg
+BOTW,93,Wildberry Crepe,Crepe,0,Wildberry,Wildberry
+BOTW,93,Wildberry Crepe,Crepe,1,Tabantha Wheat,Tabantha Wheat
+BOTW,93,Wildberry Crepe,Crepe,2,Cane Sugar,Cane Sugar
+BOTW,93,Wildberry Crepe,Crepe,3,Fresh Milk,Fresh Milk
+BOTW,93,Wildberry Crepe,Crepe,4,Egg,Egg
+BOTW,94,Egg Tart,Egg,0,Bird Egg,Bird Egg
+BOTW,94,Egg Tart,Egg,1,Tabantha Wheat,Tabantha Wheat
+BOTW,94,Egg Tart,Egg,2,Cane Sugar,Cane Sugar
+BOTW,94,Egg Tart,Egg,3,Goat Butter,Goat Butter
+BOTW,95,Egg Pudding,Egg,0,Bird Egg,Bird Egg
+BOTW,95,Egg Pudding,Egg,1,Fresh Milk,Fresh Milk
+BOTW,95,Egg Pudding,Egg,2,Cane Sugar,Cane Sugar
+BOTW,96,Fried Bananas,Fruit,0,Mighty Bananas,Mighty Bananas
+BOTW,96,Fried Bananas,Fruit,1,Tabantha Wheat,Tabantha Wheat
+BOTW,96,Fried Bananas,Fruit,2,Cane Sugar,Cane Sugar
+BOTW,97,Hot Buttered Apple,Fruit,0,Apple,Apple
+BOTW,97,Hot Buttered Apple,Fruit,1,Goat Butter,Goat Butter
+BOTW,98,Honeyed Apple,Honeyed,0,Courser Bee Honey,Courser Bee Honey
+BOTW,98,Honeyed Apple,Honeyed,1,Apple,Apple
+BOTW,99,Honeyed Fruits,Honeyed,0,Courser Bee Honey,Courser Bee Honey
+BOTW,99,Honeyed Fruits,Honeyed,1,Fruit,Other Fruits
+BOTW,100,Honey Candy,Honeyed,0,Courser Bee Honey,Courser Bee Honey

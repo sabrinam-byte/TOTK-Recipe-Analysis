@@ -1,0 +1,687 @@
+Game,Recipe Number,Recipe,Recipe Detail,Requirement Number,Options,Original Label
+BOTW,0,Creamy Heart Soup,Soup,0,Radish,Radish
+BOTW,0,Creamy Heart Soup,Soup,1,Hydromelon,Hydromelon
+BOTW,0,Creamy Heart Soup,Soup,2,Voltfruit,Voltfruit
+BOTW,0,Creamy Heart Soup,Soup,3,Fresh Milk,Fresh Milk
+BOTW,1,Cream of Mushroom Soup,Soup,0,Mushroom,Mushroom
+BOTW,1,Cream of Mushroom Soup,Soup,1,Plant,Vegetable / Herb / Flower
+BOTW,1,Cream of Mushroom Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,2,Cream of Vegetable Soup,Soup,0,Plant,Vegetable / Herb / Flower
+BOTW,2,Cream of Vegetable Soup,Soup,1,Rock Salt,Rock Salt
+BOTW,3,Veggie Cream Soup,Soup,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,3,Veggie Cream Soup,Soup,1,Rock Salt,Rock Salt
+BOTW,4,Pumpkin Stew,Stew,0,Fortified Pumpkin,Fortified Pumpkin
+BOTW,4,Pumpkin Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,4,Pumpkin Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,4,Pumpkin Stew,Stew,3,Fresh Milk,Fresh Milk
+BOTW,5,Carrot Stew,Stew,0,Carrot,Carrot
+BOTW,5,Carrot Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,5,Carrot Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,6,Vegetable Risotto,Risotto,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,6,Vegetable Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,6,Vegetable Risotto,Risotto,2,Goat Butter,Goat Butter
+BOTW,6,Vegetable Risotto,Risotto,3,Rock Salt,Rock Salt
+BOTW,7,Mushroom Risotto,Risotto,0,Mushroom,Mushroom
+BOTW,7,Mushroom Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,7,Mushroom Risotto,Risotto,2,Goat Butter,Goat Butter
+BOTW,8,Vegetable Curry,Curry,0,Carrot | Pumpkin,Carrot / Pumpkin
+BOTW,8,Vegetable Curry,Curry,1,Hylian Rice,Hylian Rice
+BOTW,8,Vegetable Curry,Curry,2,Goron Spice,Goron Spice
+BOTW,9,Curry Pilaf,Curry,0,Goat Butter,Goat Butter
+BOTW,9,Curry Pilaf,Curry,1,Hylian Rice,Hylian Rice
+BOTW,10,Curry Rice,Curry,0,Hylian Rice,Hylian Rice
+BOTW,11,Fried Egg and Rice,Rice,0,Bird Egg,Bird Egg
+BOTW,11,Fried Egg and Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,12,Veggie Rice Balls,Rice Balls,0,Plant,Vegetable / Herb / Flower
+BOTW,12,Veggie Rice Balls,Rice Balls,1,Hylian Rice,Hylian Rice
+BOTW,13,Mushroom Rice Balls,Rice Balls,0,Mushroom,Mushroom
+BOTW,14,Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,15,Mushroom Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,15,Mushroom Omelet,Omelets,1,Mushroom,Mushroom
+BOTW,15,Mushroom Omelet,Omelets,2,Goat Butter,Goat Butter
+BOTW,15,Mushroom Omelet,Omelets,3,Rock Salt,Rock Salt
+BOTW,16,Vegetable Omelet,Omelets,0,Bird Egg,Bird Egg
+BOTW,16,Vegetable Omelet,Omelets,1,Plant,Vegetable / Herb / Flower
+BOTW,16,Vegetable Omelet,Omelets,2,Goat Butter,Goat Butter
+BOTW,17,Herb Sauté,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,17,Herb Sauté,Greens,1,Goron Spice,Goron Spice
+BOTW,18,Salt-Grilled Greens,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,18,Salt-Grilled Greens,Greens,1,Rock Salt,Rock Salt
+BOTW,19,Fried Wild Greens,Greens,0,Plant,Vegetable / Herb / Flower
+BOTW,20,Copious Fried Wild Greens,Greens,0,Plant,Any 4 Different Vegetable / Herb / Flower
+BOTW,21,Fragrant Mushroom Sauté,Mushrooms,0,Mushroom,Mushroom
+BOTW,21,Fragrant Mushroom Sauté,Mushrooms,1,Goron Spice,Goron Spice
+BOTW,22,Salt-Grilled Mushrooms,Mushrooms,0,Mushroom,Mushroom
+BOTW,22,Salt-Grilled Mushrooms,Mushrooms,1,Rock Salt,Rock Salt
+BOTW,23,Steamed Mushroom,Mushrooms,0,Mushroom,Mushroom
+BOTW,23,Steamed Mushroom,Mushrooms,1,Plant,Vegetable / Herb / Flower
+BOTW,24,Mushroom Skewer,Mushrooms,0,Mushroom,Mushroom
+BOTW,25,Copious Mushroom Skewers,Mushrooms,0,Mushroom,Any 4 Different Mushrooms
+BOTW,26,Clam Chowder,Soup,0,Hearty Blueshell Snail,Hearty Blueshell Snail
+BOTW,26,Clam Chowder,Soup,1,Tabantha Wheat,Tabantha Wheat
+BOTW,26,Clam Chowder,Soup,2,Goat Butter,Goat Butter
+BOTW,26,Clam Chowder,Soup,3,Fresh Milk,Fresh Milk
+BOTW,27,Creamy Seafood Soup,Soup,0,Seafood,Any Seafood
+BOTW,27,Creamy Seafood Soup,Soup,1,Plant,Herb / Vegetable / Flower
+BOTW,27,Creamy Seafood Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,28,Seafood Curry,Curry,0,Blueshell Snail | Porgy,Blueshell Snail / Porgy
+BOTW,28,Seafood Curry,Curry,1,Hylian Rice,Hylian Rice
+BOTW,28,Seafood Curry,Curry,2,Goron Spice,Goron Spice
+BOTW,29,Salmon Risotto,Risotto,0,Hearty Salmon,Hearty Salmon
+BOTW,29,Salmon Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,29,Salmon Risotto,Risotto,2,Rock Salt,Rock Salt
+BOTW,29,Salmon Risotto,Risotto,3,Goat Butter,Goat Butter
+BOTW,30,Crab Risotto,Risotto,0,Crab,Crab
+BOTW,30,Crab Risotto,Risotto,1,Hylian Rice,Hylian Rice
+BOTW,30,Crab Risotto,Risotto,2,Rock Salt,Rock Salt
+BOTW,31,Seafood Fried Rice,Rice,0,Blueshell Snail | Porgy,Blueshell Snail / Porgy
+BOTW,31,Seafood Fried Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,31,Seafood Fried Rice,Rice,2,Rock Salt,Rock Salt
+BOTW,32,Seafood Paella,Rice,0,Blueshell Snail,Blueshell Snail & Porgy
+BOTW,32,Seafood Paella,Rice,1,Porgy,Blueshell Snail & Porgy
+BOTW,32,Seafood Paella,Rice,2,Hylian Rice,Hylian Rice
+BOTW,32,Seafood Paella,Rice,3,Rock Salt,Rock Salt
+BOTW,32,Seafood Paella,Rice,4,Goat Butter,Goat Butter
+BOTW,33,Crab Omelet with Rice,Rice,0,Crab,Crab
+BOTW,33,Crab Omelet with Rice,Rice,1,Hylian Rice,Hylian Rice
+BOTW,33,Crab Omelet with Rice,Rice,2,Rock Salt,Rock Salt
+BOTW,33,Crab Omelet with Rice,Rice,3,Egg,Egg
+BOTW,34,Seafood Rice Balls,Rice,0,Fish,Fish
+BOTW,34,Seafood Rice Balls,Rice,1,Hylian Rice,Hylian Rice
+BOTW,35,Salmon Meuniere,Meuniere,0,Hearty Salmon,Hearty Salmon
+BOTW,35,Salmon Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,35,Salmon Meuniere,Meuniere,2,Goat Butter,Goat Butter
+BOTW,36,Porgy Meuniere,Meuniere,0,Porgy,Porgy
+BOTW,36,Porgy Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,37,Seafood Meuniere,Meuniere,0,Seafood,Other Seafood
+BOTW,37,Seafood Meuniere,Meuniere,1,Tabantha Wheat,Tabantha Wheat
+BOTW,38,Fish Pie,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,38,Fish Pie,Other Seafood Specialties,1,Tabantha Wheat,Tabantha Wheat
+BOTW,38,Fish Pie,Other Seafood Specialties,2,Rock Salt,Rock Salt
+BOTW,38,Fish Pie,Other Seafood Specialties,3,Goat Butter,Goat Butter
+BOTW,39,Glazed Seafood,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,39,Glazed Seafood,Other Seafood Specialties,1,Courser Bee Honey,Courser Bee Honey
+BOTW,40,Spicy Peppered Seafood,Other Seafood Specialties,0,Seafood,Any Seafood
+BOTW,40,Spicy Peppered Seafood,Other Seafood Specialties,1,Spicy Pepper,Spicy Pepper
+BOTW,41,Crab Stir-Fry,Other Seafood Specialties,0,Crab,Crab
+BOTW,41,Crab Stir-Fry,Other Seafood Specialties,1,Goron Spice,Goron Spice
+BOTW,42,Salt-Grilled Crab,Other Seafood Specialties,0,Crab,Crab
+BOTW,42,Salt-Grilled Crab,Other Seafood Specialties,1,Rock Salt,Rock Salt
+BOTW,43,Salt-Grilled Fish,Other Seafood Specialties,0,Fish,Fish
+BOTW,44,Steamed Fish,Other Seafood Specialties,0,Fish,Fish
+BOTW,44,Steamed Fish,Other Seafood Specialties,1,Plant,Herb / Vegetable / Flower
+BOTW,45,Seafood Skewer,Skewer,0,Seafood,Any Snail or Crab
+BOTW,46,Fish Skewer,Skewer,0,Fish,Any Fish
+BOTW,47,Copious Fish Skewers,Skewer,0,Fish,Any 4 Different Fish
+BOTW,48,Fish and Mushroom Skewer,Skewer,0,Fish,Fish
+BOTW,48,Fish and Mushroom Skewer,Skewer,1,Mushroom,Mushroom
+BOTW,49,Creamy Meat Soup,Soup,0,Meat,Any Raw Meat
+BOTW,49,Creamy Meat Soup,Soup,1,Plant,Herb / Vegetable / Flower
+BOTW,49,Creamy Meat Soup,Soup,2,Rock Salt,Rock Salt
+BOTW,49,Creamy Meat Soup,Soup,3,Fresh Milk,Fresh Milk
+BOTW,50,Meat Stew,Stew,0,Meat | Bird Drumstick,Raw Meat or Bird Drumstick
+BOTW,50,Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,50,Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,50,Meat Stew,Stew,3,Fresh Milk,Fresh Milk
+BOTW,51,Prime Meat Stew,Stew,0,Raw Prime Meat | Bird Thigh,Raw Prime Meat or Bird Thigh
+BOTW,51,Prime Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,51,Prime Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,52,Gourmet Meat Stew,Stew,0,Raw Gourmet Meat | Whole Bird,Raw Gourmet Meat or Whole Bird
+BOTW,52,Gourmet Meat Stew,Stew,1,Tabantha Wheat,Tabantha Wheat
+BOTW,52,Gourmet Meat Stew,Stew,2,Goat Butter,Goat Butter
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,0,Meat,Raw Meat
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,1,Hylian Rice,Hylian Rice
+BOTW,53,"Meat Curry (Prime, Gourmet)",Curry,2,Goron Spice,Goron Spice
+BOTW,54,"Poultry Curry (Prime, Gourmet)",Curry,0,Poultry,Raw Bird
+BOTW,54,"Poultry Curry (Prime, Gourmet)",Curry,1,Hylian Rice,Hylian Rice
+BOTW,55,Steamed Meat,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,55,Steamed Meat,Other Meat Specialties,1,Plant,Herb / Vegetable / Flower
+BOTW,56,Glazed Meat,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,56,Glazed Meat,Other Meat Specialties,1,Courser Bee Honey,Courser Bee Honey
+BOTW,57,Pepper Steak,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,57,Pepper Steak,Other Meat Specialties,1,Spicy Pepper,Spicy Pepper
+BOTW,58,Meaty Rice Balls,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,58,Meaty Rice Balls,Other Meat Specialties,1,Hylian Rice,Hylian Rice
+BOTW,59,Meat-Stuffed Pumpkins,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,59,Meat-Stuffed Pumpkins,Other Meat Specialties,1,Fortified Pumpkin,Fortified Pumpkin
+BOTW,60,Meat Pie,Other Meat Specialties,0,Meat,Any Raw Meat
+BOTW,60,Meat Pie,Other Meat Specialties,1,Tabantha Wheat,Tabantha Wheat
+BOTW,60,Meat Pie,Other Meat Specialties,2,Rock Salt,Rock Salt
+BOTW,60,Meat Pie,Other Meat Specialties,3,Goat Butter,Goat Butter
+BOTW,61,"Spiced Meat Skewer (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat,Raw Meat
+BOTW,61,"Spiced Meat Skewer (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Goron Spice,Goron Spice
+BOTW,62,"Salt-Grilled Meat (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat | Poultry,Raw Meat or Bird
+BOTW,62,"Salt-Grilled Meat (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Rock Salt,Rock Salt
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Meat | Poultry,Raw Meat or Bird
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Rock Salt,Rock Salt
+BOTW,63,"Meat and Rice Bowl (Prime, Gourmet)",Graded Meat & Poultry Specialties,2,Hylian Rice,Hylian Rice
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,0,Poultry,Raw Bird
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,1,Hylian Rice,Hylian Rice
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,2,Bird Egg,Bird Egg
+BOTW,64,"Poultry Pilaf (Prime, Gourmet)",Graded Meat & Poultry Specialties,3,Goat Butter,Goat Butter
+BOTW,65,Meat Skewer,Skewer,0,Meat,Any Raw Meat
+BOTW,66,Copious Meat Skewers,Skewer,0,Any 4 Different Meats,Any 4 Different Meats
+BOTW,67,Meat and Mushroom Skewer,Skewer,0,Meat,Any Raw Meat
+BOTW,67,Meat and Mushroom Skewer,Skewer,1,Mushroom,Any Mushroom
+BOTW,68,"Meat and Seafood Fry (Prime, Gourmet)",Seafood Fry,0,Meat | Poultry,Raw Meat or Bird
+BOTW,68,"Meat and Seafood Fry (Prime, Gourmet)",Seafood Fry,1,Seafood,Seafood
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,0,Meat,Raw Meat
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,1,Hyrule Bass,Hyrule Bass
+BOTW,69,Spicy Meat and Seafood Fry,Seafood Fry,2,Spicy Pepper,Spicy Pepper
+BOTW,70,Monster Soup,Monster Soup,0,Monster Extract,Monster Extract
+BOTW,70,Monster Soup,Monster Soup,1,Tabantha Wheat,Tabantha Wheat
+BOTW,70,Monster Soup,Monster Soup,2,Goat Butter,Goat Butter
+BOTW,70,Monster Soup,Monster Soup,3,Fresh Milk,Fresh Milk
+BOTW,71,Monster Stew,Monster Stew,0,Monster Extract,Monster Extract
+BOTW,71,Monster Stew,Monster Stew,1,Meat,Any Meat
+BOTW,71,Monster Stew,Monster Stew,2,Seafood,Any Seafood
+BOTW,72,Monster Curry,Monster Curry,0,Monster Extract,Monster Extract
+BOTW,72,Monster Curry,Monster Curry,1,Hylian Rice,Hylian Rice
+BOTW,72,Monster Curry,Monster Curry,2,Goron Spice,Goron Spice
+BOTW,73,Monster Rice Balls,Monster Rice Balls,0,Monster Extract,Monster Extract
+BOTW,73,Monster Rice Balls,Monster Rice Balls,1,Hylian Rice,Hylian Rice
+BOTW,73,Monster Rice Balls,Monster Rice Balls,2,Rock Salt,Rock Salt
+BOTW,74,Monster Cake,Monster Cake,0,Monster Extract,Monster Extract
+BOTW,74,Monster Cake,Monster Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,74,Monster Cake,Monster Cake,2,Goat Butter,Goat Butter
+BOTW,74,Monster Cake,Monster Cake,3,Cane Sugar,Cane Sugar
+BOTW,75,Warm Milk,Milk,0,Fresh Milk,Fresh Milk
+BOTW,76,Wheat Bread,Bread,0,Tabantha Wheat,Tabantha Wheat
+BOTW,76,Wheat Bread,Bread,1,Rock Salt,Rock Salt
+BOTW,77,Simmered Fruit,Fruit,0,Fruit,Any Fruit
+BOTW,78,Copious Simmered Fruit,Fruit,0,Fruit,4 Different Fruits
+BOTW,79,Steamed Fruit,Fruit,0,Fruit,Any Fruit
+BOTW,79,Steamed Fruit,Fruit,1,Plant,Vegetable / Herb / Flower
+BOTW,80,Fruit and Mushroom Mix,Fruit,0,Fruit,Any Fruit
+BOTW,80,Fruit and Mushroom Mix,Fruit,1,Mushroom,Any Mushroom
+BOTW,81,Glazed Mushrooms,Glazed,0,Mushroom,Any Mushroom
+BOTW,81,Glazed Mushrooms,Glazed,1,Courser Bee Honey,Courser Bee Honey
+BOTW,82,Glazed Veggies,Glazed,0,Plant,Any Vegetable
+BOTW,83,Sauteed Peppers,Saute,0,Spicy Pepper,Spicy Pepper
+BOTW,84,Sauteed Nuts,Saute,0,Nut,Any Nuts
+BOTW,85,Apple Pie,Pie,0,Apple,Apple
+BOTW,85,Apple Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,85,Apple Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,85,Apple Pie,Pie,3,Goat Butter,Goat Butter
+BOTW,86,Pumpkin Pie,Pie,0,Pumpkin,Pumpkin
+BOTW,86,Pumpkin Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,86,Pumpkin Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,87,Fruit Pie,Pie,0,Fruit,Any Other Fruit
+BOTW,87,Fruit Pie,Pie,1,Tabantha Wheat,Tabantha Wheat
+BOTW,87,Fruit Pie,Pie,2,Cane Sugar,Cane Sugar
+BOTW,88,Carrot Cake,Cake,0,Carrot,Carrot
+BOTW,88,Carrot Cake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,88,Carrot Cake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,89,Nutcake,Cake,0,Nut,Any Nut
+BOTW,89,Nutcake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,89,Nutcake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,90,Fruitcake,Cake,0,Apple | Wildberry,Apple / Wildberry
+BOTW,90,Fruitcake,Cake,1,Tabantha Wheat,Tabantha Wheat
+BOTW,90,Fruitcake,Cake,2,Cane Sugar,Cane Sugar
+BOTW,91,Plain Crepe,Crepe,0,Tabantha Wheat,Tabantha Wheat
+BOTW,91,Plain Crepe,Crepe,1,Cane Sugar,Cane Sugar
+BOTW,91,Plain Crepe,Crepe,2,Fresh Milk,Fresh Milk
+BOTW,91,Plain Crepe,Crepe,3,Egg,Egg
+BOTW,92,Honey Crepe,Crepe,0,Courser Bee Honey,Courser Bee Honey
+BOTW,92,Honey Crepe,Crepe,1,Tabantha Wheat,Tabantha Wheat
+BOTW,92,Honey Crepe,Crepe,2,Cane Sugar,Cane Sugar
+BOTW,92,Honey Crepe,Crepe,3,Fresh Milk,Fresh Milk
+BOTW,92,Honey Crepe,Crepe,4,Egg,Egg
+BOTW,93,Wildberry Crepe,Crepe,0,Wildberry,Wildberry
+BOTW,93,Wildberry Crepe,Crepe,1,Tabantha Wheat,Tabantha Wheat
+BOTW,93,Wildberry Crepe,Crepe,2,Cane Sugar,Cane Sugar
+BOTW,93,Wildberry Crepe,Crepe,3,Fresh Milk,Fresh Milk
+BOTW,93,Wildberry Crepe,Crepe,4,Egg,Egg
+BOTW,94,Egg Tart,Egg,0,Bird Egg,Bird Egg
+BOTW,94,Egg Tart,Egg,1,Tabantha Wheat,Tabantha Wheat
+BOTW,94,Egg Tart,Egg,2,Cane Sugar,Cane Sugar
+BOTW,94,Egg Tart,Egg,3,Goat Butter,Goat Butter
+BOTW,95,Egg Pudding,Egg,0,Bird Egg,Bird Egg
+BOTW,95,Egg Pudding,Egg,1,Fresh Milk,Fresh Milk
+BOTW,95,Egg Pudding,Egg,2,Cane Sugar,Cane Sugar
+BOTW,96,Fried Bananas,Fruit,0,Mighty Bananas,Mighty Bananas
+BOTW,96,Fried Bananas,Fruit,1,Tabantha Wheat,Tabantha Wheat
+BOTW,96,Fried Bananas,Fruit,2,Cane Sugar,Cane Sugar
+BOTW,97,Hot Buttered Apple,Fruit,0,Apple,Apple
+BOTW,97,Hot Buttered Apple,Fruit,1,Goat Butter,Goat Butter
+BOTW,98,Honeyed Apple,Honeyed,0,Courser Bee Honey,Courser Bee Honey
+BOTW,98,Honeyed Apple,Honeyed,1,Apple,Apple
+BOTW,99,Honeyed Fruits,Honeyed,0,Courser Bee Honey,Courser Bee Honey
+BOTW,99,Honeyed Fruits,Honeyed,1,Fruit,Other Fruits
+BOTW,100,Honey Candy,Honeyed,0,Courser Bee Honey,Courser Bee Honey
+TOTK,0,Mushroom Skewer,-,0,Mushroom,Mushroom
+TOTK,1,Meat and Mushroom Skewer,-,0,Mushroom,Mushroom
+TOTK,1,Meat and Mushroom Skewer,-,1,Meat,Meat
+TOTK,2,Fish and Mushroom Skewer,-,0,Mushroom,Mushroom
+TOTK,2,Fish and Mushroom Skewer,-,1,Fish,Fish
+TOTK,3,Meat Skewer,-,0,Meat,Meat
+TOTK,4,Fish Skewer,-,0,Fish,Fish
+TOTK,5,Seafood Skewer,-,0,Seafood,Seafood
+TOTK,6,Copious Meat Skewers,-,0,Meat,Meat
+TOTK,6,Copious Meat Skewers,-,1,Meat,Meat
+TOTK,6,Copious Meat Skewers,-,2,Meat,Meat
+TOTK,6,Copious Meat Skewers,-,3,Meat,Meat
+TOTK,7,Copious Seafood Skewers,-,0,Fish,Fish
+TOTK,7,Copious Seafood Skewers,-,1,Fish,Fish
+TOTK,7,Copious Seafood Skewers,-,2,Fish,Fish
+TOTK,7,Copious Seafood Skewers,-,3,Fish,Fish
+TOTK,8,Steamed Fruit,-,0,Plant,Plant
+TOTK,8,Steamed Fruit,-,1,Fruit,Fruit
+TOTK,9,Steamed Tomatoes,-,0,Plant,Plant
+TOTK,9,Steamed Tomatoes,-,1,Hylian Tomato,Hylian Tomato
+TOTK,10,Steamed Mushrooms,-,0,Plant,Plant
+TOTK,10,Steamed Mushrooms,-,1,Mushroom,Mushroom
+TOTK,11,Steamed Meat,-,0,Plant,Plant
+TOTK,11,Steamed Meat,-,1,Meat,Meat
+TOTK,12,Steamed Fish,-,0,Plant,Plant
+TOTK,12,Steamed Fish,-,1,Fish,Fish
+TOTK,13,Sautéed Peppers,Cold Resistance,0,Spicy Pepper,Spicy Pepper
+TOTK,14,Sautéed Nuts,-,0,Nut,Nut
+TOTK,15,Fried Wild Greens,-,0,Plant,Plant
+TOTK,16,Copious Fried Wild Greens,-,0,Plant,Plant
+TOTK,16,Copious Fried Wild Greens,-,1,Plant,Plant
+TOTK,16,Copious Fried Wild Greens,-,2,Plant,Plant
+TOTK,16,Copious Fried Wild Greens,-,3,Plant,Plant
+TOTK,17,Cooked Stambulb,Stamina Recovery,0,Stambulb,Stambulb
+TOTK,18,Buttered Stambulb,Stamina Recovery,0,Stambulb,Stambulb
+TOTK,18,Buttered Stambulb,Stamina Recovery,1,Goat Butter,Goat Butter
+TOTK,19,Copious Mushroom Skewers,-,0,Mushroom,Mushroom
+TOTK,19,Copious Mushroom Skewers,-,1,Mushroom,Mushroom
+TOTK,19,Copious Mushroom Skewers,-,2,Mushroom,Mushroom
+TOTK,19,Copious Mushroom Skewers,-,3,Mushroom,Mushroom
+TOTK,20,Spiced Meat Skewer,-,0,Meat,Raw Meat
+TOTK,20,Spiced Meat Skewer,-,1,Goron Spice,Goron Spice
+TOTK,21,Prime Spiced Meat Skewer,-,0,Raw Prime Meat,Raw Prime Meat
+TOTK,21,Prime Spiced Meat Skewer,-,1,Goron Spice,Goron Spice
+TOTK,22,Gourmet Spiced Meat Skewer,-,0,Raw Gourmet Meat,Raw Gourmet Meat
+TOTK,22,Gourmet Spiced Meat Skewer,-,1,Goron Spice,Goron Spice
+TOTK,23,Crab Stir-Fry,-,0,Crab,Crab
+TOTK,23,Crab Stir-Fry,-,1,Goron Spice,Goron Spice
+TOTK,24,Meat and Seafood Fry,-,0,Meat,Meat
+TOTK,24,Meat and Seafood Fry,-,1,Fish,Fish
+TOTK,25,Prime Meat and Seafood Fry,-,0,Meat,Tier 2 Meat
+TOTK,25,Prime Meat and Seafood Fry,-,1,Fish,Fish
+TOTK,26,Gourmet Meat and Seafood Fry,-,0,Meat,Tier 3 Meat
+TOTK,26,Gourmet Meat and Seafood Fry,-,1,Fish,Fish
+TOTK,27,Salt-Grilled Greens,-,0,Plant,Plant
+TOTK,27,Salt-Grilled Greens,-,1,Rock Salt,Rock Salt
+TOTK,28,Salt-Grilled Mushrooms,-,0,Mushroom,Mushroom
+TOTK,28,Salt-Grilled Mushrooms,-,1,Rock Salt,Rock Salt
+TOTK,29,Salt-Grilled Meat,-,0,Meat,Tier 1 Meat
+TOTK,29,Salt-Grilled Meat,-,1,Rock Salt,Rock Salt
+TOTK,30,Salt-Grilled Prime Meat,-,0,Meat,Tier 2 Meat
+TOTK,30,Salt-Grilled Prime Meat,-,1,Rock Salt,Rock Salt
+TOTK,31,Salt-Grilled Gourmet Meat,-,0,Meat,Tier 3 Meat
+TOTK,31,Salt-Grilled Gourmet Meat,-,1,Rock Salt,Rock Salt
+TOTK,32,Salt-Grilled Fish,-,0,Fish,Fish
+TOTK,32,Salt-Grilled Fish,-,1,Rock Salt,Rock Salt
+TOTK,33,Salt-Grilled Crab,-,0,Crab,Crab
+TOTK,33,Salt-Grilled Crab,-,1,Rock Salt,Rock Salt
+TOTK,34,Herb Sauté,-,0,Plant,Plant
+TOTK,34,Herb Sauté,-,1,Goron Spice,Goron Spice
+TOTK,35,Fragrant Mushroom Sauté,-,0,Mushroom,Mushroom
+TOTK,35,Fragrant Mushroom Sauté,-,1,Goron Spice,Goron Spice
+TOTK,36,Pepper Steak,-,0,Meat,Meat
+TOTK,36,Pepper Steak,-,1,Spicy Pepper,Spicy Pepper
+TOTK,37,Pepper Seafood,-,0,Fish,Fish
+TOTK,37,Pepper Seafood,-,1,Spicy Pepper,Spicy Pepper
+TOTK,38,Fragrant Seafood Stew,-,0,Fish,Fish
+TOTK,38,Fragrant Seafood Stew,-,1,Stambulb,Stambulb
+TOTK,38,Fragrant Seafood Stew,-,2,Oil Jar,Oil Jar
+TOTK,39,Deep-Fried Drumstick,-,0,Poultry,Raw Bird Drumstick
+TOTK,39,Deep-Fried Drumstick,-,1,Oil Jar,Oil Jar
+TOTK,40,Deep-Fried Thigh,-,0,Poultry,Raw Bird Thigh
+TOTK,40,Deep-Fried Thigh,-,1,Oil Jar,Oil Jar
+TOTK,41,Deep-Fried Bird Roast,-,0,Raw Whole Bird,Raw Whole Bird
+TOTK,41,Deep-Fried Bird Roast,-,1,Oil Jar,Oil Jar
+TOTK,42,Seafood Meunière,-,0,Fish,Fish
+TOTK,42,Seafood Meunière,-,1,Goat Butter,Goat Butter
+TOTK,42,Seafood Meunière,-,2,Tabantha Wheat,Tabantha Wheat
+TOTK,43,Porgy Meunière,-,0,Porgy,Porgy
+TOTK,43,Porgy Meunière,-,1,Goat Butter,Goat Butter
+TOTK,43,Porgy Meunière,-,2,Tabantha Wheat,Tabantha Wheat
+TOTK,44,Salmon Meunière,-,0,Hearty Salmon,Hearty Salmon
+TOTK,44,Salmon Meunière,-,1,Goat Butter,Goat Butter
+TOTK,44,Salmon Meunière,-,2,Tabantha Wheat,Tabantha Wheat
+TOTK,45,Fruit and Mushroom Mix,-,0,Mushroom,Mushroom
+TOTK,45,Fruit and Mushroom Mix,-,1,Fruit,Fruit
+TOTK,46,Simmered Fruit,-,0,Fruit,Fruit
+TOTK,47,Copious Simmered Fruit,-,0,Fruit,Fruit
+TOTK,47,Copious Simmered Fruit,-,1,Fruit,Fruit
+TOTK,47,Copious Simmered Fruit,-,2,Fruit,Fruit
+TOTK,47,Copious Simmered Fruit,-,3,Fruit,Fruit
+TOTK,48,Simmered Tomato,-,0,Hylian Tomato,Hylian Tomato
+TOTK,49,Fruity Tomato Stew,-,0,Hylian Tomato,Hylian Tomato
+TOTK,49,Fruity Tomato Stew,-,1,Fresh Milk,Fresh Milk
+TOTK,49,Fruity Tomato Stew,-,2,Rock Salt,Rock Salt
+TOTK,50,Tomato Mushroom Stew,-,0,Mushroom,Mushroom
+TOTK,50,Tomato Mushroom Stew,-,1,Hylian Tomato,Hylian Tomato
+TOTK,51,Tomato Seafood Soup,-,0,Fish,Fish
+TOTK,51,Tomato Seafood Soup,-,1,Hylian Tomato,Hylian Tomato
+TOTK,52,Cream of Vegetable Soup,-,0,Plant,Plant
+TOTK,52,Cream of Vegetable Soup,-,1,Rock Salt,Rock Salt
+TOTK,52,Cream of Vegetable Soup,-,2,Fresh Milk,Fresh Milk
+TOTK,53,Veggie Cream Soup,-,0,Pumpkin | Carrot,Pumpkin or Carrot
+TOTK,53,Veggie Cream Soup,-,1,Rock Salt,Rock Salt
+TOTK,53,Veggie Cream Soup,-,2,Fresh Milk,Fresh Milk
+TOTK,54,Cream of Mushroom Soup,-,0,Mushroom,Mushroom
+TOTK,54,Cream of Mushroom Soup,-,1,Plant,Plant
+TOTK,54,Cream of Mushroom Soup,-,2,Rock Salt,Rock Salt
+TOTK,54,Cream of Mushroom Soup,-,3,Fresh Milk,Fresh Milk
+TOTK,55,Creamy Meat Soup,-,0,Meat,Meat
+TOTK,55,Creamy Meat Soup,-,1,Plant,Plant
+TOTK,55,Creamy Meat Soup,-,2,Rock Salt,Rock Salt
+TOTK,55,Creamy Meat Soup,-,3,Fresh Milk,Fresh Milk
+TOTK,56,Creamy Seafood Soup,-,0,Fish,Fish
+TOTK,56,Creamy Seafood Soup,-,1,Plant,Plant
+TOTK,56,Creamy Seafood Soup,-,2,Rock Salt,Rock Salt
+TOTK,56,Creamy Seafood Soup,-,3,Fresh Milk,Fresh Milk
+TOTK,57,Snail Chowder,-,0,Sneaky River Snail,Sneaky River Snail
+TOTK,57,Snail Chowder,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,57,Snail Chowder,-,2,Fresh Milk,Fresh Milk
+TOTK,57,Snail Chowder,-,3,Goat Butter,Goat Butter
+TOTK,58,Creamy Heart Soup,-,0,Radish,Radish
+TOTK,58,Creamy Heart Soup,-,1,Voltfruit,Voltfruit
+TOTK,58,Creamy Heart Soup,-,2,Hydromelon,Hydromelon
+TOTK,58,Creamy Heart Soup,-,3,Fresh Milk,Fresh Milk
+TOTK,59,Glazed Veggies,-,0,Plant,Plant
+TOTK,59,Glazed Veggies,-,1,Courser Bee Honey,Courser Bee Honey
+TOTK,60,Glazed Mushrooms,-,0,Mushroom,Mushroom
+TOTK,60,Glazed Mushrooms,-,1,Courser Bee Honey,Courser Bee Honey
+TOTK,61,Glazed Meat,-,0,Meat,Meat
+TOTK,61,Glazed Meat,-,1,Courser Bee Honey,Courser Bee Honey
+TOTK,62,Glazed Seafood,-,0,Fish,Fish
+TOTK,62,Glazed Seafood,-,1,Courser Bee Honey,Courser Bee Honey
+TOTK,63,Curry Rice,-,0,Hylian Rice,Hylian Rice
+TOTK,63,Curry Rice,-,1,Goron Spice,Goron Spice
+TOTK,64,Vegetable Curry,-,0,Pumpkin | Carrot,Pumpkin or Carrot
+TOTK,64,Vegetable Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,64,Vegetable Curry,-,2,Goron Spice,Goron Spice
+TOTK,65,Meat Curry,-,0,Meat,Raw Meat
+TOTK,65,Meat Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,65,Meat Curry,-,2,Goron Spice,Goron Spice
+TOTK,66,Prime Meat Curry,-,0,Raw Prime Meat,Raw Prime Meat
+TOTK,66,Prime Meat Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,66,Prime Meat Curry,-,2,Goron Spice,Goron Spice
+TOTK,67,Gourmet Meat Curry,-,0,Raw Gourmet Meat,Raw Gourmet Meat
+TOTK,67,Gourmet Meat Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,67,Gourmet Meat Curry,-,2,Goron Spice,Goron Spice
+TOTK,68,Poultry Curry,-,0,Poultry,Raw Bird Drumstick
+TOTK,68,Poultry Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,68,Poultry Curry,-,2,Goron Spice,Goron Spice
+TOTK,69,Prime Poultry Curry,-,0,Poultry,Raw Bird Thigh
+TOTK,69,Prime Poultry Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,69,Prime Poultry Curry,-,2,Goron Spice,Goron Spice
+TOTK,70,Gourmet Poultry Curry,-,0,Raw Whole Bird,Raw Whole Bird
+TOTK,70,Gourmet Poultry Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,70,Gourmet Poultry Curry,-,2,Goron Spice,Goron Spice
+TOTK,71,Seafood Curry,-,0,Porgy,Porgy
+TOTK,71,Seafood Curry,-,1,Hylian Rice,Hylian Rice
+TOTK,71,Seafood Curry,-,2,Goron Spice,Goron Spice
+TOTK,72,Cheesy Curry,-,0,Hylian Rice,Hylian Rice
+TOTK,72,Cheesy Curry,-,1,Hateno Cheese,Hateno Cheese
+TOTK,72,Cheesy Curry,-,2,Goron Spice,Goron Spice
+TOTK,73,Carrot Stew,-,0,Carrot,Carrot
+TOTK,73,Carrot Stew,-,1,Goat Butter,Goat Butter
+TOTK,73,Carrot Stew,-,2,Fresh Milk,Fresh Milk
+TOTK,73,Carrot Stew,-,3,Tabantha Wheat,Tabantha Wheat
+TOTK,74,Pumpkin Stew,-,0,Pumpkin,Pumpkin
+TOTK,74,Pumpkin Stew,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,74,Pumpkin Stew,-,2,Fresh Milk,Fresh Milk
+TOTK,74,Pumpkin Stew,-,3,Goat Butter,Goat Butter
+TOTK,75,Meat Stew,-,0,Meat,Tier 1 Meat
+TOTK,75,Meat Stew,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,75,Meat Stew,-,2,Fresh Milk,Fresh Milk
+TOTK,75,Meat Stew,-,3,Goat Butter,Goat Butter
+TOTK,76,Prime Meat Stew,-,0,Meat,Tier 2 Meat
+TOTK,76,Prime Meat Stew,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,76,Prime Meat Stew,-,2,Fresh Milk,Fresh Milk
+TOTK,76,Prime Meat Stew,-,3,Goat Butter,Goat Butter
+TOTK,77,Gourmet Meat Stew,-,0,Meat,Tier 3 Meat
+TOTK,77,Gourmet Meat Stew,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,77,Gourmet Meat Stew,-,2,Fresh Milk,Fresh Milk
+TOTK,77,Gourmet Meat Stew,-,3,Goat Butter,Goat Butter
+TOTK,78,Meat-Stuffed Pumpkin,-,0,Pumpkin,Pumpkin
+TOTK,78,Meat-Stuffed Pumpkin,-,1,Meat,Meat
+TOTK,79,Vegetable Risotto,-,0,Pumpkin | Carrot,Pumpkin or Carrot
+TOTK,79,Vegetable Risotto,-,1,Hylian Rice,Hylian Rice
+TOTK,79,Vegetable Risotto,-,2,Rock Salt,Rock Salt
+TOTK,79,Vegetable Risotto,-,3,Goat Butter,Goat Butter
+TOTK,80,Mushroom Risotto,-,0,Mushroom,Mushroom
+TOTK,80,Mushroom Risotto,-,1,Hylian Rice,Hylian Rice
+TOTK,80,Mushroom Risotto,-,2,Rock Salt,Rock Salt
+TOTK,80,Mushroom Risotto,-,3,Goat Butter,Goat Butter
+TOTK,81,Salmon Risotto,-,0,Hearty Salmon,Hearty Salmon
+TOTK,81,Salmon Risotto,-,1,Hylian Rice,Hylian Rice
+TOTK,81,Salmon Risotto,-,2,Rock Salt,Rock Salt
+TOTK,81,Salmon Risotto,-,3,Goat Butter,Goat Butter
+TOTK,82,Crab Risotto,-,0,Crab,Crab
+TOTK,82,Crab Risotto,-,1,Hylian Rice,Hylian Rice
+TOTK,82,Crab Risotto,-,2,Rock Salt,Rock Salt
+TOTK,82,Crab Risotto,-,3,Goat Butter,Goat Butter
+TOTK,83,Cheesy Risotto,-,0,Fish | Mushroom | Plant,Fish / Mushroom / Plant
+TOTK,83,Cheesy Risotto,-,1,Hateno Cheese,Hateno Cheese
+TOTK,83,Cheesy Risotto,-,2,Hylian Rice,Hylian Rice
+TOTK,83,Cheesy Risotto,-,3,Rock Salt,Rock Salt
+TOTK,84,Poultry Pilaf,-,0,Poultry,Raw Bird Drumstick
+TOTK,84,Poultry Pilaf,-,1,Bird Egg,Bird Egg
+TOTK,84,Poultry Pilaf,-,2,Hylian Rice,Hylian Rice
+TOTK,84,Poultry Pilaf,-,3,Goat Butter,Goat Butter
+TOTK,85,Prime Poultry Pilaf,-,0,Poultry,Raw Bird Thigh
+TOTK,85,Prime Poultry Pilaf,-,1,Bird Egg,Bird Egg
+TOTK,85,Prime Poultry Pilaf,-,2,Hylian Rice,Hylian Rice
+TOTK,85,Prime Poultry Pilaf,-,3,Goat Butter,Goat Butter
+TOTK,86,Gourmet Poultry Pilaf,-,0,Raw Whole Bird,Raw Whole Bird
+TOTK,86,Gourmet Poultry Pilaf,-,1,Bird Egg,Bird Egg
+TOTK,86,Gourmet Poultry Pilaf,-,2,Hylian Rice,Hylian Rice
+TOTK,86,Gourmet Poultry Pilaf,-,3,Goat Butter,Goat Butter
+TOTK,87,Seafood Paella,-,0,Porgy,Porgy
+TOTK,87,Seafood Paella,-,1,Crab,Crab
+TOTK,87,Seafood Paella,-,2,Hylian Rice,Hylian Rice
+TOTK,87,Seafood Paella,-,3,Goat Butter,Goat Butter
+TOTK,87,Seafood Paella,-,4,Rock Salt,Rock Salt
+TOTK,88,Curry Pilaf,-,0,Goron Spice,Goron Spice
+TOTK,88,Curry Pilaf,-,1,Hylian Rice,Hylian Rice
+TOTK,88,Curry Pilaf,-,2,Goat Butter,Goat Butter
+TOTK,89,Fried Egg and Rice,-,0,Hylian Rice,Hylian Rice
+TOTK,89,Fried Egg and Rice,-,1,Bird Egg,Bird Egg
+TOTK,90,Crunchy Fried Rice,-,0,Meat,Meat
+TOTK,90,Crunchy Fried Rice,-,1,Oil Jar,Oil Jar
+TOTK,90,Crunchy Fried Rice,-,2,Hylian Rice,Hylian Rice
+TOTK,90,Crunchy Fried Rice,-,3,Bird Egg,Bird Egg
+TOTK,91,Seafood Fried Rice,-,0,Porgy,Porgy
+TOTK,91,Seafood Fried Rice,-,1,Hylian Rice,Hylian Rice
+TOTK,91,Seafood Fried Rice,-,2,Rock Salt,Rock Salt
+TOTK,92,Crab Omelet with Rice,-,0,Crab,Crab
+TOTK,92,Crab Omelet with Rice,-,1,Bird Egg,Bird Egg
+TOTK,92,Crab Omelet with Rice,-,2,Hylian Rice,Hylian Rice
+TOTK,92,Crab Omelet with Rice,-,3,Rock Salt,Rock Salt
+TOTK,93,Meat and Rice Bowl,-,0,Meat,Raw Meat
+TOTK,93,Meat and Rice Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,93,Meat and Rice Bowl,-,2,Rock Salt,Rock Salt
+TOTK,94,Prime Meat and Rice Bowl,-,0,Raw Prime Meat,Raw Prime Meat
+TOTK,94,Prime Meat and Rice Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,94,Prime Meat and Rice Bowl,-,2,Rock Salt,Rock Salt
+TOTK,95,Gourmet Meat and Rice Bowl,-,0,Raw Gourmet Meat,Raw Gourmet Meat
+TOTK,95,Gourmet Meat and Rice Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,95,Gourmet Meat and Rice Bowl,-,2,Rock Salt,Rock Salt
+TOTK,96,Cheesy Meat Bowl,-,0,Meat,Raw Meat
+TOTK,96,Cheesy Meat Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,96,Cheesy Meat Bowl,-,2,Hateno Cheese,Hateno Cheese
+TOTK,96,Cheesy Meat Bowl,-,3,Rock Salt,Rock Salt
+TOTK,97,Prime Cheesy Meat Bowl,-,0,Raw Prime Meat,Raw Prime Meat
+TOTK,97,Prime Cheesy Meat Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,97,Prime Cheesy Meat Bowl,-,2,Hateno Cheese,Hateno Cheese
+TOTK,97,Prime Cheesy Meat Bowl,-,3,Rock Salt,Rock Salt
+TOTK,98,Gourmet Cheesy Meat Bowl,-,0,Raw Gourmet Meat,Raw Gourmet Meat
+TOTK,98,Gourmet Cheesy Meat Bowl,-,1,Hylian Rice,Hylian Rice
+TOTK,98,Gourmet Cheesy Meat Bowl,-,2,Hateno Cheese,Hateno Cheese
+TOTK,98,Gourmet Cheesy Meat Bowl,-,3,Rock Salt,Rock Salt
+TOTK,99,Veggie Rice Balls,-,0,Plant,Plant
+TOTK,99,Veggie Rice Balls,-,1,Hylian Rice,Hylian Rice
+TOTK,100,Mushroom Rice Balls,-,0,Mushroom,Mushroom
+TOTK,100,Mushroom Rice Balls,-,1,Hylian Rice,Hylian Rice
+TOTK,101,Meaty Rice Balls,-,0,Meat,Meat
+TOTK,101,Meaty Rice Balls,-,1,Hylian Rice,Hylian Rice
+TOTK,102,Seafood Rice Balls,-,0,Fish,Fish
+TOTK,102,Seafood Rice Balls,-,1,Hylian Rice,Hylian Rice
+TOTK,103,Veggie Porridge,-,0,Plant,Plant
+TOTK,103,Veggie Porridge,-,1,Hylian Rice,Hylian Rice
+TOTK,103,Veggie Porridge,-,2,Fresh Milk,Fresh Milk
+TOTK,104,Wheat Bread,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,104,Wheat Bread,-,1,Rock Salt,Rock Salt
+TOTK,105,Melty Cheesy Bread,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,105,Melty Cheesy Bread,-,1,Hateno Cheese,Hateno Cheese
+TOTK,106,Hylian Tomato Pizza,-,0,Hylian Tomato,Hylian Tomato
+TOTK,106,Hylian Tomato Pizza,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,106,Hylian Tomato Pizza,-,2,Hateno Cheese,Hateno Cheese
+TOTK,107,Meat Pie,-,0,Meat,Meat
+TOTK,107,Meat Pie,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,107,Meat Pie,-,2,Goat Butter,Goat Butter
+TOTK,107,Meat Pie,-,3,Rock Salt,Rock Salt
+TOTK,108,Fish Pie,-,0,Fish,Fish
+TOTK,108,Fish Pie,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,108,Fish Pie,-,2,Goat Butter,Goat Butter
+TOTK,108,Fish Pie,-,3,Rock Salt,Rock Salt
+TOTK,109,Cheesy Tomato,-,0,Hylian Tomato,Hylian Tomato
+TOTK,109,Cheesy Tomato,-,1,Hateno Cheese,Hateno Cheese
+TOTK,110,Cheesy Baked Fish,-,0,Fish,Fish
+TOTK,110,Cheesy Baked Fish,-,1,Hateno Cheese,Hateno Cheese
+TOTK,111,Omelet,-,0,Bird Egg,Bird Egg
+TOTK,112,Vegetable Omelet,-,0,Plant,Plant
+TOTK,112,Vegetable Omelet,-,1,Bird Egg,Bird Egg
+TOTK,112,Vegetable Omelet,-,2,Goat Butter,Goat Butter
+TOTK,112,Vegetable Omelet,-,3,Rock Salt,Rock Salt
+TOTK,113,Mushroom Omelet,-,0,Mushroom,Mushroom
+TOTK,113,Mushroom Omelet,-,1,Bird Egg,Bird Egg
+TOTK,113,Mushroom Omelet,-,2,Rock Salt,Rock Salt
+TOTK,113,Mushroom Omelet,-,3,Goat Butter,Goat Butter
+TOTK,114,Cheesy Omelet,-,0,Mushroom | Plant,Mushroom / Plant
+TOTK,114,Cheesy Omelet,-,1,Hateno Cheese,Hateno Cheese
+TOTK,114,Cheesy Omelet,-,2,Bird Egg,Bird Egg
+TOTK,114,Cheesy Omelet,-,3,Rock Salt,Rock Salt
+TOTK,115,Hot Buttered Apple,-,0,Apple | Golden Apple,Apple / Golden Apple
+TOTK,115,Hot Buttered Apple,-,1,Goat Butter,Goat Butter
+TOTK,116,Honeyed Fruits,-,0,Fruit,Fruit
+TOTK,116,Honeyed Fruits,-,1,Courser Bee Honey,Courser Bee Honey
+TOTK,117,Honeyed Apple,Stamina Recovery,0,Apple | Golden Apple,Apple / Golden Apple
+TOTK,117,Honeyed Apple,Stamina Recovery,1,Courser Bee Honey,Courser Bee Honey
+TOTK,118,Honey Candy,Stamina Recovery,0,Courser Bee Honey,Courser Bee Honey
+TOTK,119,Fried Bananas,-,0,Mighty Bananas,Mighty Bananas
+TOTK,119,Fried Bananas,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,119,Fried Bananas,-,2,Cane Sugar,Cane Sugar
+TOTK,120,Egg Pudding,-,0,Bird Egg,Bird Egg
+TOTK,120,Egg Pudding,-,1,Fresh Milk,Fresh Milk
+TOTK,120,Egg Pudding,-,2,Cane Sugar,Cane Sugar
+TOTK,121,Plain Crepe,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,121,Plain Crepe,-,1,Fresh Milk,Fresh Milk
+TOTK,121,Plain Crepe,-,2,Bird Egg,Bird Egg
+TOTK,121,Plain Crepe,-,3,Cane Sugar,Cane Sugar
+TOTK,122,Wildberry Crepe,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,122,Wildberry Crepe,-,1,Fresh Milk,Fresh Milk
+TOTK,122,Wildberry Crepe,-,2,Bird Egg,Bird Egg
+TOTK,122,Wildberry Crepe,-,3,Cane Sugar,Cane Sugar
+TOTK,122,Wildberry Crepe,-,4,Wildberry,Wildberry
+TOTK,123,Honey Crepe,Stamina Recovery,0,Tabantha Wheat,Tabantha Wheat
+TOTK,123,Honey Crepe,Stamina Recovery,1,Fresh Milk,Fresh Milk
+TOTK,123,Honey Crepe,Stamina Recovery,2,Bird Egg,Bird Egg
+TOTK,123,Honey Crepe,Stamina Recovery,3,Cane Sugar,Cane Sugar
+TOTK,123,Honey Crepe,Stamina Recovery,4,Courser Bee Honey,Courser Bee Honey
+TOTK,124,Nutcake,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,124,Nutcake,-,1,Goat Butter,Goat Butter
+TOTK,124,Nutcake,-,2,Cane Sugar,Cane Sugar
+TOTK,124,Nutcake,-,3,Nut,Nut
+TOTK,125,Fruitcake,-,0,Dessert Fruit,Dessert Fruit
+TOTK,125,Fruitcake,-,1,Apple | Wildberry,Apple or Wildberry
+TOTK,125,Fruitcake,-,2,Tabantha Wheat,Tabantha Wheat
+TOTK,125,Fruitcake,-,3,Cane Sugar,Cane Sugar
+TOTK,126,Carrot Cake,-,0,Carrot,Carrot
+TOTK,126,Carrot Cake,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,126,Carrot Cake,-,2,Cane Sugar,Cane Sugar
+TOTK,126,Carrot Cake,-,3,Goat Butter,Goat Butter
+TOTK,127,Pumpkin Pie,-,0,Pumpkin,Pumpkin
+TOTK,127,Pumpkin Pie,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,127,Pumpkin Pie,-,2,Cane Sugar,Cane Sugar
+TOTK,127,Pumpkin Pie,-,3,Goat Butter,Goat Butter
+TOTK,128,Cheesecake,-,0,Hateno Cheese,Hateno Cheese
+TOTK,128,Cheesecake,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,128,Cheesecake,-,2,Cane Sugar,Cane Sugar
+TOTK,129,Fruit Pie,-,0,Fruit,Fruit
+TOTK,129,Fruit Pie,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,129,Fruit Pie,-,2,Goat Butter,Goat Butter
+TOTK,129,Fruit Pie,-,3,Cane Sugar,Cane Sugar
+TOTK,130,Apple Pie,-,0,Apple | Golden Apple,Apple / Golden Apple
+TOTK,130,Apple Pie,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,130,Apple Pie,-,2,Goat Butter,Goat Butter
+TOTK,130,Apple Pie,-,3,Cane Sugar,Cane Sugar
+TOTK,131,Egg Tart,-,0,Bird Egg,Bird Egg
+TOTK,131,Egg Tart,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,131,Egg Tart,-,2,Goat Butter,Goat Butter
+TOTK,131,Egg Tart,-,3,Cane Sugar,Cane Sugar
+TOTK,132,Milk,-,0,Fresh Milk,Fresh Milk
+TOTK,133,Noble Pursuit,-,0,Palm Fruit,Palm Fruit
+TOTK,133,Noble Pursuit,-,1,Hydromelon,Hydromelon
+TOTK,133,Noble Pursuit,-,2,Voltfruit,Voltfruit
+TOTK,133,Noble Pursuit,-,3,Rock Salt,Rock Salt
+TOTK,134,Monster Stew,-,0,Meat,Meat
+TOTK,134,Monster Stew,-,1,Fish,Fish
+TOTK,134,Monster Stew,-,2,Monster Extract,Monster Extract
+TOTK,135,Monster Soup,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,135,Monster Soup,-,1,Goat Butter,Goat Butter
+TOTK,135,Monster Soup,-,2,Fresh Milk,Fresh Milk
+TOTK,135,Monster Soup,-,3,Monster Extract,Monster Extract
+TOTK,136,Monster Curry,-,0,Hylian Rice,Hylian Rice
+TOTK,136,Monster Curry,-,1,Goron Spice,Goron Spice
+TOTK,136,Monster Curry,-,2,Monster Extract,Monster Extract
+TOTK,137,Monster Rice Balls,-,0,Hylian Rice,Hylian Rice
+TOTK,137,Monster Rice Balls,-,1,Rock Salt,Rock Salt
+TOTK,137,Monster Rice Balls,-,2,Monster Extract,Monster Extract
+TOTK,138,Monster Cake,-,0,Tabantha Wheat,Tabantha Wheat
+TOTK,138,Monster Cake,-,1,Cane Sugar,Cane Sugar
+TOTK,138,Monster Cake,-,2,Monster Extract,Monster Extract
+TOTK,138,Monster Cake,-,3,Goat Butter,Goat Butter
+TOTK,139,Dark Stew,-,0,Dark Clump,Dark Clump
+TOTK,139,Dark Stew,-,1,Meat,Meat
+TOTK,139,Dark Stew,-,2,Fish,Fish
+TOTK,140,Dark Soup,-,0,Dark Clump,Dark Clump
+TOTK,140,Dark Soup,-,1,Tabantha Wheat,Tabantha Wheat
+TOTK,140,Dark Soup,-,2,Goat Butter,Goat Butter
+TOTK,140,Dark Soup,-,3,Fresh Milk,Fresh Milk
+TOTK,141,Dark Curry,-,0,Dark Clump,Dark Clump
+TOTK,141,Dark Curry,-,1,Goron Spice,Goron Spice
+TOTK,141,Dark Curry,-,2,Hylian Rice,Hylian Rice
+TOTK,142,Dark Rice Ball,-,0,Dark Clump,Dark Clump
+TOTK,142,Dark Rice Ball,-,1,Rock Salt,Rock Salt
+TOTK,142,Dark Rice Ball,-,2,Hylian Rice,Hylian Rice
+TOTK,143,Dark Cake,-,0,Dark Clump,Dark Clump
+TOTK,143,Dark Cake,-,1,Cane Sugar,Cane Sugar
+TOTK,143,Dark Cake,-,2,Tabantha Wheat,Tabantha Wheat
+TOTK,143,Dark Cake,-,3,Goat Butter,Goat Butter
+TOTK,144,Rock-Hard Food,-,0,Ore,Ore
+TOTK,145,Energizing Elixir,Stamina Recovery,0,Enemy,Enemy
+TOTK,145,Energizing Elixir,Stamina Recovery,1,Energetic Rhino Beetle | Restless Cricket,Energetic Rhino Beetle / Restless Cricket
+TOTK,146,Hasty Elixir,Speed Up,0,Enemy,Enemy
+TOTK,146,Hasty Elixir,Speed Up,1,Hot-Footed Frog | Hightail Lizard,Hot-Footed Frog / Hightail Lizard
+TOTK,147,Spicy Elixir,Cold Resistance,0,Enemy,Enemy
+TOTK,147,Spicy Elixir,Cold Resistance,1,Summerwing Butterfly | Warm Darner,Summerwing Butterfly / Warm Darner
+TOTK,148,Chilly Elixir,Heat Resistance,0,Enemy,Enemy
+TOTK,148,Chilly Elixir,Heat Resistance,1,Winterwing Butterfly | Cold Darner,Winterwing Butterfly / Cold Darner
+TOTK,149,Electro Elixir,Shock Resistance,0,Enemy,Enemy
+TOTK,149,Electro Elixir,Shock Resistance,1,Thunderwing Butterfly | Electric Darner,Thunderwing Butterfly / Electric Darner
+TOTK,150,Fireproof Elixir,Flame Guard,0,Enemy,Enemy
+TOTK,150,Fireproof Elixir,Flame Guard,1,Smotherwing Butterfly | Fireproof Lizard,Smotherwing Butterfly / Fireproof Lizard
+TOTK,151,Mighty Elixir,Attack Up,0,Enemy,Enemy
+TOTK,151,Mighty Elixir,Attack Up,1,Bladed Rhino Beetle,Bladed Rhino Beetle
+TOTK,152,Tough Elixir,Defense Up,0,Enemy,Enemy
+TOTK,152,Tough Elixir,Defense Up,1,Rugged Rhino Beetle,Rugged Rhino Beetle
+TOTK,153,Sneaky Elixir,Stealth Up,0,Enemy,Enemy
+TOTK,153,Sneaky Elixir,Stealth Up,1,Sunset Firefly,Sunset Firefly
+TOTK,154,Sticky Elixir,Slip Resistance,0,Enemy,Enemy
+TOTK,154,Sticky Elixir,Slip Resistance,1,Sticky Frog | Sticky Lizard,Sticky Frog / Sticky Lizard
+TOTK,155,Bright Elixir,Glow,0,Enemy,Enemy
+TOTK,155,Bright Elixir,Glow,1,Deep Firefly,Deep Firefly
+TOTK,156,Enduring Elixir,Extra Stamina,0,Enemy,Enemy
+TOTK,156,Enduring Elixir,Extra Stamina,1,Tireless Frog,Tireless Frog
+TOTK,157,Hearty Elixir,Extra Hearts,0,Enemy,Enemy
+TOTK,157,Hearty Elixir,Extra Hearts,1,Hearty Lizard,Hearty Lizard
+TOTK,158,Fairy Tonic,-,0,Fairy,Fairy
